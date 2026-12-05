@@ -916,6 +916,11 @@ int main(int argc,char**argv){
     return 0;
   }
   std::string a1=argv[1];
+  if(a1=="version" || a1=="--version"){
+    std::cout<<"MADLANG v7\n";
+    return 0;
+  }
+
   if(a1=="--map"){
     for(int c=0;c<CMD_COUNT;c++){
       std::cout<<CMD_NAMES[c];

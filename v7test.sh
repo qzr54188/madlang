@@ -1,5 +1,5 @@
 #!/bin/bash
-cd /data/data/com.termux/files/home/madproj
+cd "$(dirname "$0")" || exit 1
 PASS=0
 FAIL=0
 
